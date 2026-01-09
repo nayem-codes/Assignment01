@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* shared style */
+.font-inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.logo img{
+    width: 139px;
+    height: 60px;
+}
+
+.btn {
+    background-color: #30B868;
+    border: none;
+    padding: 12.5px 16px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 16px;
+    color: white;
+}
+
+/* main style */
+
+header {
+    padding-top: 21px;
+}
+
+nav {
+    width: 85%;
+    max-width: 1360px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .menu {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+nav .menu a {
+    font-size: 16px;
+    color: #000;
+    text-decoration: none;
+    align-items: center;
+}
