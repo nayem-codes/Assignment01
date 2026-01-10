@@ -158,3 +158,42 @@ nav .menu a {
     line-height: 20px;
     color: #627382;
 }
+
+#brain {
+    padding-top: 120px;
+}
+
+#brain .brain-content {
+    width: 85%;
+    max-width: 1360px;
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.brain-text span {
+    font-size: 16px;
+    line-height: 20px;
+    color: #30B868;
+    margin-bottom: 16px;
+}
+
+.brain-text h2 {
+    font-size: 48px;
+    color: 001931;
+    margin-bottom: 16px;
+}
+
+.brain-text p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+    margin-bottom: 40px;
+}
+
+.brain-content ul li {
+    list-style: none;
+    gap: 16px;
+    align-items: center;
+}
